@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+dependencies = [
+  "fastapi",
+  "httpx"
+]
+name = "sebco-commons-qa"
+version = "0.1.0"
+description = "Shared QA utilities for API testing and automation"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+  { name = "Sebastian Couto" }
+]
+
+
+[tool.setuptools.packages.find]
+include = ["commons_qa*"]

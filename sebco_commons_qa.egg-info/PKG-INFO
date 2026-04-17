@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: sebco-commons-qa
+Version: 0.1.0
+Summary: Shared QA utilities for API testing and automation
+Author: Sebastian Couto
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: fastapi
+Requires-Dist: httpx
+Dynamic: license-file
+
+# sebco-commons-qa
+
+Shared QA utilities for API testing and automation.
+
+## Install
+
+```bash
+pip install git+https://github.com/PlatformUnityCI/sebco-commons-qa.git@main
